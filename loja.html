@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html lang="pt-MZ">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Kubazari Pemba - O mercado digital da nossa cidade.">
+
+    <title>Kubazari Pemba | Mercado Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main id="app">
+
+    <!-- CABEÇALHO E PÁGINA INICIAL -->
+    <section id="inicio">
+
+        <header class="pad brand">
+
+            <div class="logo">
+                <b>
+                    🛒 KUBAZARI
+                    <span>PEMBA</span>
+                </b>
+
+                <small>O mercado digital da nossa cidade!</small>
+            </div>
+
+            <a href="#carrinho" class="cartbtn">
+                🛒
+                <span class="badge">2</span>
+            </a>
+
+        </header>
+
+        <!-- DESTAQUE PRINCIPAL -->
+        <section class="hero">
+
+            <div>
+                <h2>
+                    Tudo o que procura,
+                    num só lugar!
+                </h2>
+
+                <p>
+                    Compre produtos locais e descubra
+                    vendedores de Moçambique.
+                </p>
+            </div>
+
+            <img src="mulher.jpg" alt="Cliente do Kubazari">
+
+        </section>
+
+        <div class="pad">
+
+            <!-- PESQUISA -->
+            <input
+                class="field"
+                type="search"
+                placeholder="🔍 O que procura hoje?"
+            >
+
+            <!-- CATEGORIAS -->
+            <div class="head">
+                <h3>Categorias</h3>
+            </div>
+
+            <div class="cats">
+
+                <div>
+                    <span>🧺</span>
+                    Alimentação
+                </div>
+
+                <div>
+                    <span>👕</span>
+                    Moda
+                </div>
+
+                <div>
+                    <span>🏠</span>
+                    Casa
+                </div>
+
+                <div>
+                    <span>📱</span>
+                    Electrónica
+                </div>
+
+            </div>
+
+            <!-- PRODUTOS EM DESTAQUE -->
+            <div class="head">
+                <h3>Produtos em Destaque</h3>
+                <a href="#produtos">Ver todos</a>
+            </div>
+
+            <div class="grid" id="produtos">
+
+                <article class="card">
+
+                    <img
+                        class="pic"
+                        src="arroz.jpg"
+                        alt="Arroz de 5 kg"
+                    >
+
+                    <b>Arroz (5 kg)</b>
+
+                    <div class="row">
+                        <span class="price">450 MT</span>
+
+                        <button class="add" type="button">
+                            +
+                        </button>
+                    </div>
+
+                </article>
+
+                <article class="card">
+
+                    <img
+                        class="pic"
+                        src="capulana.jpg"
+                        alt="Capulana"
+                    >
+
+                    <b>Capulana</b>
+
+                    <div class="row">
+                        <span class="price">350 MT</span>
+
+                        <button class="add" type="button">
+                            +
+                        </button>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+        <!-- NAVEGAÇÃO INFERIOR -->
+        <nav class="bottom-nav">
+
+            <a href="#inicio">
+                <span>🏠</span>
+                Início
+            </a>
+
+            <a href="#produtos">
+                <span>▦</span>
+                Produtos
+            </a>
+
+            <a href="#carrinho">
+                <span>🛍️</span>
+                Carrinho
+            </a>
+
+            <a href="#conta">
+                <span>👤</span>
+                Minha Conta
+            </a>
+
+        </nav>
+
+    </section>
+
+
+    <!-- CARRINHO DE COMPRAS -->
+    <section id="carrinho">
+
+        <header class="top">
+
+            <a href="#inicio">←</a>
+
+            <h1>Carrinho de Compras</h1>
+
+            <span></span>
+
+        </header>
+
+        <div class="pad">
+
+            <!-- PRODUTO 1 -->
+            <article class="item">
+
+                <img
+                    class="pic"
+                    src="arroz.jpg"
+                    alt="Arroz"
+                >
+
+                <div class="info">
+                    <b>Arroz (5 kg)</b>
+                    <div class="price">450 MT</div>
+                </div>
+
+                <div class="qty">
+                    <button type="button">−</button>
+                    <b>1</b>
+                    <button type="button">+</button>
+                </div>
+
+                <button type="button" aria-label="Remover arroz">
+                    🗑️
+                </button>
+
+            </article>
+
+            <!-- PRODUTO 2 -->
+            <article class="item">
+
+                <img
+                    class="pic"
+                    src="capulana.jpg"
+                    alt="Capulana"
+                >
+
+                <div class="info">
+                    <b>Capulana</b>
+                    <div class="price">350 MT</div>
+                </div>
+
+                <div class="qty">
+                    <button type="button">−</button>
+                    <b>1</b>
+                    <button type="button">+</button>
+                </div>
+
+                <button type="button" aria-label="Remover capulana">
+                    🗑️
+                </button>
+
+            </article>
+
+            <!-- TOTAL -->
+            <div class="row total">
+
+                <b>Total</b>
+
+                <span class="price">800 MT</span>
+
+            </div>
+
+            <!-- ENTREGA -->
+            <h3>🚚 Método de Entrega</h3>
+
+            <label class="opt">
+                <input
+                    type="radio"
+                    name="entrega"
+                    value="domicilio"
+                    checked
+                >
+                Entrega ao Domicílio
+            </label>
+
+            <label class="opt">
+                <input
+                    type="radio"
+                    name="entrega"
+                    value="loja"
+                >
+                Levantamento na Loja
+            </label>
+
+            <!-- PAGAMENTO -->
+            <h3>📱 Forma de Pagamento</h3>
+
+            <label class="opt">
+                <input
+                    type="radio"
+                    name="pagamento"
+                    value="mpesa"
+                    checked
+                >
+                M-Pesa
+            </label>
+
+            <label class="opt">
+                <input
+                    type="radio"
+                    name="pagamento"
+                    value="entrega"
+                >
+                Pagamento na Entrega
+            </label>
+
+            <a class="btn" href="#dados">
+                Continuar →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- DADOS DO COMPRADOR -->
+    <section id="dados">
+
+        <header class="top">
+
+            <a href="#carrinho">←</a>
+
+            <h1>Finalizar Compra</h1>
+
+            <span></span>
+
+        </header>
+
+        <form class="pad">
+
+            <div class="steps">
+
+                <div class="on">
+                    <i>1</i>
+                    Produtos
+                </div>
+
+                <div class="on">
+                    <i>2</i>
+                    Dados
+                </div>
+
+                <div>
+                    <i>3</i>
+                    Confirmar
+                </div>
+
+            </div>
+
+            <h3>👤 Dados do Comprador</h3>
+
+            <label for="nome">
+                Nome Completo
+            </label>
+
+            <input
+                class="field"
+                id="nome"
+                type="text"
+                placeholder="Introduza o seu nome"
+                required
+            >
+
+            <label for="tel">
+                Número de Telefone
+            </label>
+
+            <input
+                class="field"
+                id="tel"
+                type="tel"
+                placeholder="+258 84 123 4567"
+                required
+            >
+
+            <label for="end">
+                📍 Endereço de Entrega
+            </label>
+
+            <textarea
+                class="field"
+                id="end"
+                placeholder="Cidade, bairro, rua e ponto de referência"
+            ></textarea>
+
+            <div class="two">
+
+                <a class="btn alt" href="#carrinho">
+                    Voltar
+                </a>
+
+                <a class="btn" href="#sucesso">
+                    Continuar →
+                </a>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <!-- CONFIRMAÇÃO DA ENCOMENDA -->
+    <section id="sucesso">
+
+        <div class="ok">
+
+            <div class="tick">✓</div>
+
+            <h2>Encomenda Confirmada!</h2>
+
+            <p>
+                A sua encomenda foi efectuada com sucesso.
+            </p>
+
+            <div class="ref">
+
+                Referência da Encomenda:
+
+                <b>KP-001234</b>
+
+            </div>
+
+            <p>
+                Obrigado por comprar no Kubazari Pemba!
+            </p>
+
+            <a class="btn" href="#inicio">
+                🏠 Nova Compra
+            </a>
+
+            <p class="note">
+                Versão demonstrativa.
+                Nenhuma encomenda foi enviada.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MINHA CONTA -->
+    <section id="conta">
+
+        <header class="top">
+
+            <a href="#inicio">←</a>
+
+            <h1>Minha Conta</h1>
+
+            <span></span>
+
+        </header>
+
+        <div class="pad">
+
+            <h2>Bem-vindo ao Kubazari!</h2>
+
+            <p>
+                Entre na sua conta ou crie uma nova
+                para comprar e vender produtos.
+            </p>
+
+            <a href="#inicio" class="btn">
+                Voltar ao Mercado
+            </a>
+
+        </div>
+
+    </section>
+
+</main> 
+
+</body>
+</html>

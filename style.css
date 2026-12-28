@@ -1,0 +1,812 @@
+/* =========================================================
+   KUBAZARI PEMBA — CSS PRINCIPAL
+   Guardar como: css/style.css
+   ========================================================= */
+
+:root {
+    --primary: #f47721;
+    --primary-dark: #df5f0d;
+    --primary-light: #fff0e5;
+    --ink: #202124;
+    --muted: #737373;
+    --bg: #f6f7f9;
+    --white: #ffffff;
+    --border: #e8e8e8;
+    --success: #16864b;
+    --shadow: 0 8px 24px rgba(25, 25, 25, .07);
+    --radius: 16px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.5;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+#app {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Ecrãs: por defeito, mostrar a página inicial.
+   Os restantes ecrãs aparecem quando o utilizador navega
+   para o respetivo endereço (#carrinho, #dados, etc.). */
+
+#app > section {
+    display: none;
+    min-height: 100vh;
+    background: var(--bg);
+    padding-bottom: 90px;
+}
+
+#inicio {
+    display: block;
+}
+
+#app > section:target {
+    display: block;
+}
+
+#app:has(> #carrinho:target) > #inicio,
+#app:has(> #dados:target) > #inicio,
+#app:has(> #sucesso:target) > #inicio,
+#app:has(> #conta:target) > #inicio {
+    display: none;
+}
+
+/* Cabeçalho inicial */
+
+.pad {
+    width: min(100% - 36px, 1100px);
+    margin-inline: auto;
+}
+
+.brand {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 14px;
+}
+
+.logo b {
+    display: block;
+    color: var(--primary);
+    font-size: 25px;
+    line-height: 1.1;
+    letter-spacing: -.7px;
+}
+
+.logo b span {
+    color: var(--ink);
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.logo small {
+    display: block;
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.cartbtn {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: var(--primary-light);
+    font-size: 22px;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    display: grid;
+    place-items: center;
+    min-width: 20px;
+    height: 20px;
+    padding-inline: 5px;
+    border: 2px solid var(--white);
+    border-radius: 20px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* Destaque principal */
+
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: min(100% - 36px, 1100px);
+    min-height: 210px;
+    margin: 10px auto 24px;
+    padding: 28px;
+    overflow: hidden;
+    border-radius: 22px;
+    background: linear-gradient(115deg, #f47721, #ff9b43);
+    color: var(--white);
+}
+
+.hero > div {
+    position: relative;
+    z-index: 1;
+    max-width: 480px;
+}
+
+.hero h2 {
+    max-width: 430px;
+    margin-bottom: 10px;
+    font-size: clamp(25px, 4vw, 38px);
+    line-height: 1.13;
+    letter-spacing: -.8px;
+}
+
+.hero p {
+    max-width: 390px;
+    color: rgba(255,255,255,.93);
+    font-size: 15px;
+}
+
+.hero img {
+    width: 190px;
+    height: 170px;
+    flex: 0 0 190px;
+    border: 5px solid rgba(255,255,255,.28);
+    border-radius: 50%;
+    object-fit: cover;
+    background: rgba(255,255,255,.15);
+}
+
+/* Pesquisa */
+
+.field {
+    display: block;
+    width: 100%;
+    min-height: 49px;
+    margin: 10px 0 22px;
+    padding: 13px 16px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    outline: none;
+    background: var(--white);
+    color: var(--ink);
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.field:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(244,119,33,.13);
+}
+
+textarea.field {
+    min-height: 105px;
+    resize: vertical;
+}
+
+/* Títulos de secção */
+
+.head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 26px 0 15px;
+}
+
+.head h3, h3 {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.head a {
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Categorias */
+
+.cats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.cats > div {
+    display: flex;
+    min-height: 100px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 6px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--white);
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    transition: transform .2s, border-color .2s;
+}
+
+.cats > div:hover {
+    transform: translateY(-3px);
+    border-color: var(--primary);
+}
+
+.cats span {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 13px;
+    background: var(--primary-light);
+    font-size: 23px;
+}
+
+/* Produtos */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    padding-bottom: 20px;
+}
+
+.card {
+    min-width: 0;
+    padding: 10px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--white);
+    box-shadow: 0 3px 12px rgba(0,0,0,.035);
+}
+
+.card .pic {
+    width: 100%;
+    height: 145px;
+    margin-bottom: 11px;
+    border-radius: 11px;
+    background: #f0f0f0;
+}
+
+.card > b {
+    display: block;
+    min-height: 24px;
+    font-size: 14px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.card .row {
+    margin-top: 10px;
+}
+
+.price {
+    color: var(--primary-dark);
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.add {
+    display: grid;
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    border: 0;
+    border-radius: 11px;
+    background: var(--primary);
+    color: var(--white);
+    font-size: 24px;
+    line-height: 1;
+    transition: background .2s, transform .2s;
+}
+
+.add:hover {
+    transform: scale(1.06);
+    background: var(--primary-dark);
+}
+
+/* Navegação inferior */
+
+.bottom-nav {
+    position: fixed;
+    z-index: 20;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    min-height: 68px;
+    padding: 7px max(10px, calc((100% - 700px) / 2));
+    border-top: 1px solid var(--border);
+    background: rgba(255,255,255,.97);
+    box-shadow: 0 -5px 20px rgba(0,0,0,.045);
+}
+
+.bottom-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2px;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.bottom-nav a span {
+    font-size: 21px;
+}
+
+.bottom-nav a:hover,
+.bottom-nav a:focus {
+    color: var(--primary-dark);
+}
+
+/* Cabeçalho das páginas internas */
+
+.top {
+    position: sticky;
+    z-index: 10;
+    top: 0;
+    display: grid;
+    grid-template-columns: 42px 1fr 42px;
+    align-items: center;
+    gap: 10px;
+    min-height: 65px;
+    padding: 10px max(18px, calc((100% - 1100px) / 2));
+    border-bottom: 1px solid var(--border);
+    background: rgba(255,255,255,.97);
+}
+
+.top > a {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    font-size: 23px;
+}
+
+.top h1 {
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Carrinho */
+
+.item {
+    display: grid;
+    grid-template-columns: 72px minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 12px;
+    margin: 14px 0;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--white);
+}
+
+.item .pic {
+    width: 72px;
+    height: 72px;
+    border-radius: 10px;
+    background: #f0f0f0;
+}
+
+.info b {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.info .price {
+    font-size: 14px;
+}
+
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.qty button,
+.item > button {
+    display: grid;
+    place-items: center;
+    width: 29px;
+    height: 29px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--ink);
+}
+
+.item > button {
+    border: 0;
+    color: #d64545;
+    font-size: 17px;
+}
+
+.total {
+    margin: 22px 0;
+    padding: 18px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.total b {
+    font-size: 17px;
+}
+
+.total .price {
+    font-size: 21px;
+}
+
+#carrinho h3 {
+    margin: 23px 0 12px;
+    font-size: 16px;
+}
+
+.opt {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 9px 0;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    background: var(--white);
+    font-size: 14px;
+}
+
+.opt input {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--primary);
+}
+
+/* Botões gerais */
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 49px;
+    margin-top: 22px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--primary);
+    color: var(--white);
+    font-weight: 700;
+    text-align: center;
+    transition: background .2s, transform .2s;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    background: var(--primary-dark);
+}
+
+.btn.alt {
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: var(--ink);
+}
+
+/* Finalização e dados */
+
+#dados form {
+    max-width: 650px;
+}
+
+.steps {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 24px 0 30px;
+}
+
+.steps > div {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #999;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.steps i {
+    display: grid;
+    place-items: center;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: #e9e9e9;
+    font-style: normal;
+}
+
+.steps .on {
+    color: var(--primary-dark);
+}
+
+.steps .on i {
+    background: var(--primary);
+    color: var(--white);
+}
+
+#dados h3 {
+    margin-bottom: 18px;
+}
+
+#dados form > label {
+    display: block;
+    margin: 15px 0 5px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.two .btn {
+    margin-top: 15px;
+}
+
+/* Confirmação */
+
+#sucesso {
+    align-items: center;
+    justify-content: center;
+    padding: 25px 18px 90px;
+}
+
+#sucesso:target {
+    display: flex;
+}
+
+.ok {
+    width: min(100%, 470px);
+    padding: 32px 23px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+.tick {
+    display: grid;
+    place-items: center;
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #e5f7ed;
+    color: var(--success);
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.ok h2 {
+    margin-bottom: 10px;
+    font-size: 23px;
+}
+
+.ok p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.ref {
+    margin: 22px 0;
+    padding: 15px;
+    border: 1px dashed #f3b17e;
+    border-radius: 12px;
+    background: var(--primary-light);
+    font-size: 13px;
+}
+
+.ref b {
+    display: block;
+    margin-top: 5px;
+    color: var(--primary-dark);
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.ok .note {
+    margin-top: 17px;
+    font-size: 11px;
+}
+
+/* Minha conta */
+
+#conta .pad {
+    padding-top: 28px;
+}
+
+#conta h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+#conta p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Ecrãs maiores */
+
+@media (min-width: 700px) {
+    #app > section {
+        padding-bottom: 35px;
+    }
+
+    .brand {
+        min-height: 95px;
+    }
+
+    .hero {
+        min-height: 270px;
+        padding: 42px;
+    }
+
+    .hero img {
+        width: 220px;
+        height: 220px;
+        flex-basis: 220px;
+    }
+
+    .cats {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .cats > div {
+        min-height: 120px;
+        font-size: 14px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .card .pic {
+        height: 190px;
+    }
+
+    .bottom-nav {
+        position: static;
+        width: min(100% - 36px, 700px);
+        min-height: 58px;
+        margin: 25px auto 0;
+        padding: 8px;
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        box-shadow: none;
+    }
+
+    .item {
+        grid-template-columns: 85px minmax(0, 1fr) auto auto;
+        padding: 15px;
+    }
+
+    .item .pic {
+        width: 85px;
+        height: 85px;
+    }
+}
+
+/* Telemóveis pequenos */
+
+@media (max-width: 380px) {
+    .pad {
+        width: calc(100% - 24px);
+    }
+
+    .hero {
+        width: calc(100% - 24px);
+        min-height: 175px;
+        padding: 19px;
+    }
+
+    .hero img {
+        width: 105px;
+        height: 105px;
+        flex-basis: 105px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .hero p {
+        font-size: 12px;
+    }
+
+    .cats {
+        gap: 7px;
+    }
+
+    .cats > div {
+        font-size: 10px;
+    }
+
+    .item {
+        grid-template-columns: 55px minmax(0, 1fr) auto;
+        gap: 8px;
+    }
+
+    .item .pic {
+        width: 55px;
+        height: 55px;
+    }
+
+    .item > button {
+        grid-column: 3;
+        justify-self: end;
+    }
+
+    .qty {
+        grid-column: 2 / 4;
+        justify-self: start;
+    }
+}
