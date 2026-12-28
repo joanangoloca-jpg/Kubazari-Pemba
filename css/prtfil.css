@@ -1,0 +1,259 @@
+
+/* Link dos vendedores */
+
+.link-vendedores {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #ae693f;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.link-vendedores:hover {
+    background-color: #79370e;
+    transform: translateY(-2px);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fbf7f4;
+    color: #333;
+}
+
+
+/* Container */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+
+/* Perfil do vendedor */
+
+.perfil {
+     background-image: url("../imagem/OIP (3).webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: o.4;
+    padding: 25px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.dados-vendedor h1 {
+    font-size: 28px;
+    margin-bottom: 9px;
+}
+
+.dados-vendedor p {
+    margin: 6px 0;
+    color: #170606;
+}
+
+.categoria {
+    color: #f28c28 !important;
+    font-weight: bold;
+    opacity: 100%;
+}
+
+.avaliacao {
+    color: #f28c28 !important;
+    font-weight: bold;
+}
+
+
+/* Favorito */
+
+.favorito {
+    position: absolute;
+    right: 25px;
+    top: 25px;
+
+    border: none;
+    background: #fff0e4;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    font-size: 25px;
+    color: #f28c28;
+
+    cursor: pointer;
+}
+
+.descricao {
+    background: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.descricao h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.descricao p {
+    color: #666;
+    line-height: 1.6;
+}
+
+
+/* Título dos produtos */
+
+.produtos {
+    margin-top: 30px;
+}
+
+.titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.titulo h2 {
+    font-size: 25px;
+}
+
+.titulo a {
+    color: #f28c28;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* Grid */
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+/* Produto */
+
+.produto {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+}
+
+.produto-info {
+    padding: 15px;
+}
+
+.produto-info h3 {
+    margin-bottom: 8px;
+}
+
+.preco {
+    color: #f28c28;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+
+/* Botão comprar */
+
+.produto-info button {
+    width: 100%;
+    padding: 10px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #f28c28;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.produto-info button:hover {
+    background-image:"C:\Users\AJCRP4_3\Desktop\Projeto Kubazari\imagem\download.webp";                 
+}
+.acoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.acoes button {
+    flex: 1;
+    padding: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.contactar {
+    background: #f28c28;
+    color: white;
+}
+
+.pedido {
+    background: #fff0e4;
+    color: #f28c28;
+}
+
+@media (max-width: 800px) {
+
+    .produtos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .produtos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .acoes {
+        flex-direction: column;
+    }
+
+}

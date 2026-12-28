@@ -1,0 +1,950 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+
+
+.voltar{
+     background-color:rgba(255, 255, 255, 0.832);
+    text-decoration: none;
+    font-size: 20px;
+    border: 10 solid orange;
+   color: #d78a17;
+    border-radius:10px ;
+    padding: 5px;
+    position: relative;
+    right: 1200px;
+    margin-top: -180px;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+.capa {
+    height: 300px;
+    position: relative;
+    background:
+        linear-gradient(
+            
+            rgba(129, 107, 53, 0));
+ 
+    background: url("imagem/rima.webp") center / cover no-repeat;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+   
+}
+
+.capa::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+}
+
+.capa-texto {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 1100px;
+    text-align: center;
+    color: white;
+}
+
+.capa-texto h1 {
+    font-size: 40px;
+    font-weight: 500;
+    text-shadow: 0 3px 10px rgba(9, 9, 9, 0.35);
+}
+
+
+
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+.h{
+    color: rgb(239, 134, 6);
+}
+
+.caixa{
+    border-radius: 10px ;
+    border:solid black 0px;
+    margin: 30px;
+    background-color: whitesmoke;
+    box-shadow: 1 3px 3px orange;
+    padding: 15px;
+   
+}
+
+
+.sobre-texto{
+      border-radius: 10px ;
+    border:solid black 0px;
+    margin: 30px;
+    background-color: whitesmoke;
+    box-shadow: 1 3px 3px orange;
+    padding: 15px;
+}
+
+.vendedor{
+
+
+
+  border-radius: 10px ;
+    border:solid black 0px;
+    margin: 30px;
+    background-color: whitesmoke;
+    box-shadow: 1 3px 3px orange;
+    padding: 15px;
+
+}
+
+.c{
+  border-radius: 10px ;
+    border:solid black 0px;
+    margin: 30px;
+    background-color: whitesmoke;
+    box-shadow: 1 3px 3px rgba(255, 166, 0, 0.074);
+    padding: 15px;
+}
+
+
+.imagem{
+    width: 50px;
+    width: 100px;
+}
+
+.conteiner{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff8f3;
+    color: #49301f;
+    line-height: 1.6;
+}
+
+/* ==============================
+   CABEÇALHO E CAPA
+============================== */
+
+header {
+    width: 100%;
+}
+
+.capa {
+    width: 100%;
+    min-height: 350px;
+
+    background:
+        linear-gradient(
+            rgba(75, 38, 15, 0.65),
+            rgba(75, 38, 15, 0.65)
+        ),
+        url("../imagem/y.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    padding: 30px;
+}
+
+.capa-texto h1 {
+    color: #ffffff;
+    font-size: 42px;
+    text-align: center;
+    max-width: 800px;
+    line-height: 1.3;
+}
+
+/* BOTÃO VOLTAR */
+
+.voltar {
+    position: absolute;
+    top: 25px;
+    left: 30px;
+}
+
+.voltar a {
+    display: inline-block;
+    text-decoration: none;
+    color: #9b4b1d;
+    background: #ffffff;
+
+    padding: 12px 25px;
+    border-radius: 8px;
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voltar a:hover {
+    background: #a9470e;
+    color: white;
+}
+
+/* ==============================
+   INFORMAÇÕES DA BANCA
+============================== */
+
+.caixa {
+    max-width: 1100px;
+    margin: 45px auto 25px;
+
+    background: #ffffff;
+    padding: 35px;
+
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(100, 55, 25, 0.08);
+}
+
+.h {
+    color: orange;
+    margin-bottom: 18px;
+}
+
+.caixa h1 {
+    font-size: 28px;
+}
+
+.caixa p {
+    color: #705744;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* ==============================
+   SOBRE O VENDEDOR
+============================== */
+
+.sobre-texto {
+    max-width: 1100px;
+    margin: 25px auto;
+
+    background: #ffeadb;
+    padding: 35px;
+
+    border-radius: 15px;
+}
+
+.sobre-texto h2 {
+    font-size: 24px;
+}
+
+.sobre-texto p {
+    color: #705744;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* BENEFÍCIOS */
+
+.beneficios {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+.beneficios div {
+    flex: 1;
+    min-width: 180px;
+
+    background: white;
+    padding: 20px;
+
+    border-radius: 10px;
+    text-align: center;
+
+    color: orange;
+    font-weight: bold;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+}
+
+/* ==============================
+   CONTEÚDO PRINCIPAL
+============================== */
+
+.conteiner {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* CARTÃO DO VENDEDOR */
+
+.vendedor {
+    background: white;
+    padding: 35px;
+
+    border-radius: 15px;
+    margin-bottom: 45px;
+
+    box-shadow: 0 5px 18px rgba(100, 55, 25, 0.07);
+}
+
+.vendedor h2 {
+    font-size: 25px;
+}
+
+.vendedor p {
+    margin-bottom: 12px;
+    color: #705744;
+}
+
+.categoria {
+    color: orange!important;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ==============================
+   BOTÕES
+============================== */
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+
+    padding: 13px 25px;
+    margin: 15px 10px 0 0;
+
+    border-radius: 8px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn.principal {
+    background: orange;
+    color: white;
+}
+
+.btn.contacto {
+    background: #f5dfd0;
+    color: orange;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+/* ==============================
+   TÍTULO DOS PRODUTOS
+============================== */
+
+.conteiner > h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.conteiner > a {
+    display: inline-block;
+    color: orange;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.conteiner > a:hover {
+    text-decoration: underline;
+}
+
+/* ==============================
+   GRELHA DE PRODUTOS
+============================== */
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* CARTÃO INDIVIDUAL */
+
+.c {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 18px rgba(100, 55, 25, 0.09);
+
+    transition: 0.3s;
+}
+
+.c:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(100, 55, 25, 0.15);
+}
+
+/* IMAGEM DOS PRODUTOS */
+
+.imagem {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+}
+
+.imagem img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+
+    transition: 0.4s;
+}
+
+.c:hover .imagem img {
+    transform: scale(1.07);
+}
+
+/* INFORMAÇÕES DOS PRODUTOS */
+
+.c h3 {
+    color: orange;
+    font-size: 20px;
+    margin: 15px 18px 8px;
+}
+
+.c p {
+    color: #806b5b;
+    font-size: 14px;
+    margin: 0 18px 12px;
+}
+
+.c strong {
+    display: block;
+    color: orange;
+    font-size: 19px;
+    margin: 15px 18px;
+}
+
+/* BOTÃO FAZER PEDIDO */
+
+.c button {
+    display: block;
+    width: calc(100% - 36px);
+
+    margin: 15px 18px 20px;
+    padding: 13px;
+
+    background: orange;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.c button:hover {
+    background: orange;
+}
+
+
+
+
+@media (max-width: 950px) {
+
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .capa-texto h1 {
+        font-size: 34px;
+    }
+
+    .caixa,
+    .sobre-texto {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}
+
+/* ==============================
+   TELEMÓVEIS
+============================== */
+
+@media (max-width: 600px) {
+
+    .capa {
+        min-height: 280px;
+        padding: 20px;
+    }
+
+    .capa-texto h1 {
+        font-size: 25px;
+    }
+
+    .voltar {
+        top: 15px;
+        left: 15px;
+    }
+
+    .voltar a {
+        padding: 9px 17px;
+    }
+
+    .caixa,
+    .sobre-texto,
+    .vendedor {
+        padding: 22px;
+        margin: 20px 12px;
+    }
+
+    .caixa h1 {
+        font-size: 23px;
+    }
+
+    .beneficios {
+        flex-direction: column;
+    }
+
+    .produtos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .conteiner {
+        padding: 12px;
+        margin: 25px auto;
+    }
+
+    .btn {
+        display: block;
+        text-align: center;
+        margin: 12px 0;
+    }
+
+    .imagem {
+        height: 250px;
+    }
+}
+
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+}
+
+/* BARRA SUPERIOR */
+.barra-topo {
+    background: #ff6900;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 4%;
+    font-size: 14px;
+    gap: 15px;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 4%;
+    gap: 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icone-logo {
+    font-size: 48px;
+}
+
+.logo h1 {
+    font-size: 34px;
+    color: #222;
+}
+
+.logo h2 {
+    color: #ff6900;
+    text-align: center;
+    font-size: 25px;
+}
+
+.pesquisa {
+    display: flex;
+    width: 48%;
+    border: 2px solid #ddd;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.pesquisa input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 15px;
+}
+
+.pesquisa button {
+    background: #ff6900;
+    color: white;
+    border: none;
+    padding: 0 25px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.acoes {
+    display: flex;
+    gap: 25px;
+}
+
+.acoes a {
+    text-decoration: none;
+    color: #222;
+    font-size: 27px;
+    text-align: center;
+}
+
+.acoes small {
+    display: block;
+    font-size: 13px;
+}
+
+/* MENU */
+.menu {
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 15px 4%;
+    border-top: 1px solid #eee;
+    box-shadow: 0 2px 5px #ddd;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    padding: 12px;
+}
+
+.menu a:hover,
+.menu .ativo {
+    color: #ff6900;
+    border-bottom: 3px solid #ff6900;
+}
+
+.menu .categorias {
+    background: #ff6900;
+    color: white;
+    border-radius: 10px;
+    padding: 16px 25px;
+    font-weight: bold;
+}
+
+/* CONTEÚDO */
+.container {
+    width: 94%;
+    margin: 30px auto;
+}
+
+.titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.titulo h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.titulo p {
+    color: #777;
+}
+
+.titulo select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: white;
+}
+
+/* GRELHA DOS PRODUTOS */
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+/* CARTÃO */
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #eee;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+/* FOTOGRAFIAS */
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* INFORMAÇÕES */
+.info {
+    padding: 12px;
+}
+
+.info h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.info p {
+    font-size: 15px;
+    color: #555;
+    min-height: 38px;
+    margin-bottom: 12px;
+}
+
+/* PREÇO */
+.preco {
+    color: #f56a00;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.preco del {
+    color: #999;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+/* AVALIAÇÕES */
+.avaliacao {
+    color: #ffb900;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.avaliacao span {
+    color: #555;
+    font-size: 14px;
+}
+
+/* BOTÃO */
+.comprar {
+    background: #ff6900;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 13px 5px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.comprar:hover {
+    background: #d95700;
+}
+
+/* ETIQUETAS */
+.desconto,
+.mais-vendido {
+    position: absolute;
+    top: 12px;
+    left: 10px;
+    background: #f52323;
+    color: white;
+    padding: 7px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+
+
+/* TABLETS */
+@media (max-width: 1000px) {
+    .produtos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .cabecalho {
+        flex-wrap: wrap;
+    }
+
+    .pesquisa {
+        width: 55%;
+    }
+}
+
+/* TELEMÓVEIS */
+@media (max-width: 650px) {
+    .barra-topo {
+        flex-direction: column;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .cabecalho {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .logo h1 {
+        font-size: 27px;
+    }
+
+    .logo h2 {
+        font-size: 20px;
+    }
+
+    .icone-logo {
+        font-size: 35px;
+    }
+
+    .pesquisa {
+        width: 100%;
+    }
+
+    .acoes {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .menu {
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 10px;
+    }
+
+    .menu a {
+        white-space: nowrap;
+        font-size: 14px;
+    }
+
+    .titulo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .card img {
+        height: 150px;
+    }
+
+    .info {
+        padding: 9px;
+    }
+
+    .info h3 {
+        font-size: 15px;
+    }
+
+    .info p {
+        font-size: 13px;
+    }
+
+    .preco {
+        font-size: 16px;
+    }
+
+    .avaliacao {
+        font-size: 15px;
+    }
+
+    .comprar {
+        font-size: 12px;
+        padding: 11px 3px;
+    }
+}

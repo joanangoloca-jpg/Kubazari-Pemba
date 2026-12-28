@@ -1,0 +1,414 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff8f1;
+    color: #292929;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   CONTAINER PRINCIPAL
+========================= */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: stretch;
+}
+
+
+/* =========================
+   LADO ESQUERDO
+========================= */
+
+.login-info {
+    width: 50%;
+    padding: 70px 8%;
+    background: linear-gradient(
+        135deg,
+        #fff3e6,
+        #ffe0bd
+    );
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.logo-icon {
+    width: 65px;
+    height: 65px;
+
+    background: #ff7300;
+    color: white;
+
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 32px;
+}
+
+.logo h1 {
+    color: #ff7300;
+    font-size: 38px;
+    line-height: 1;
+}
+
+.logo h2 {
+    font-size: 28px;
+    color: #292929;
+}
+
+
+/* Slogan */
+
+.slogan {
+    font-size: 17px;
+    color: #666;
+    margin-bottom: 55px;
+}
+
+
+/* Título */
+
+.login-info h3 {
+    font-size: 42px;
+    line-height: 1.15;
+    max-width: 520px;
+    margin-bottom: 50px;
+}
+
+
+
+
+.beneficios {
+    display: flex;
+    gap: 25px;
+}
+
+.beneficios div {
+    text-align: center;
+    min-width: 120px;
+}
+
+.beneficios span {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.beneficios p {
+    font-size: 15px;
+    line-height: 1.4;
+    color: #555;
+}
+
+
+/* =========================
+   CAIXA DE LOGIN
+========================= */
+
+.login-box {
+    width: 50%;
+    max-width: 650px;
+
+    margin: auto;
+    padding: 55px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Logo dentro do login */
+
+.login-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.login-logo .logo-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 27px;
+}
+
+.login-logo h1 {
+    color: #ff7300;
+    font-size: 30px;
+    line-height: 1;
+}
+
+.login-logo h2 {
+    font-size: 22px;
+}
+
+
+/* Título */
+
+.login-box > h3 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+
+/* Descrição */
+
+.descricao {
+    text-align: center;
+    color: #777;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   CAMPOS
+========================= */
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.campo input {
+    width: 100%;
+    height: 55px;
+
+    border: 1px solid #ddd;
+    border-radius: 12px;
+
+    padding: 0 18px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.campo input:focus {
+    border-color: #ff7300;
+    box-shadow: 0 0 0 3px rgba(255, 115, 0, 0.12);
+}
+
+.campo input::placeholder {
+    color: #aaa;
+}
+
+
+/* =========================
+   OPÇÕES
+========================= */
+
+.opcoes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin: 10px 0 25px;
+    font-size: 14px;
+}
+
+.opcoes label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.opcoes input {
+    accent-color: #ff7300;
+}
+
+.opcoes a {
+    color: #ff7300;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.opcoes a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   BOTÃO ENTRAR
+========================= */
+
+button {
+    width: 100%;
+    height: 55px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #ff7300;
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e86400;
+    transform: translateY(-2px);
+}
+
+
+
+.separador {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin: 30px 0;
+}
+
+.separador::before,
+.separador::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+
+.separador span {
+    color: #999;
+}
+
+
+/* =========================
+   CRIAR CONTA
+========================= */
+
+.criar-conta {
+    width: 100%;
+    height: 55px;
+
+    border: 1px solid #ff7300;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ff7300;
+
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.criar-conta:hover {
+    background: #fff1e4;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 900px) {
+
+    .login-container {
+        flex-direction: column;
+    }
+
+    .login-info {
+        width: 100%;
+        padding: 50px 30px;
+        text-align: center;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .login-info h3 {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 34px;
+    }
+
+    .beneficios {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .login-box {
+        width: 90%;
+        margin: 30px auto;
+        padding: 35px 25px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .login-info {
+        padding: 40px 20px;
+    }
+
+    .login-info h3 {
+        font-size: 28px;
+    }
+
+    .slogan {
+        margin-bottom: 30px;
+    }
+
+    .beneficios {
+        gap: 15px;
+    }
+
+    .beneficios div {
+        min-width: 90px;
+    }
+
+    .login-box {
+        width: 94%;
+        padding:
+    }}
